@@ -5,7 +5,7 @@
 
 <!-- ======================= TYPING EFFECT (título) ======================= -->
 <p align="center">
-  <a href="https://melissa-portfolio-nu.vercel.app/#home">
+  <a href="https://mellcosta.dev">
     <img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=24&duration=2800&pause=900&color=C77DFF&center=true&vCenter=true&width=650&lines=Frontend+Developer+%F0%9F%92%BB;Software+Tester+(QA)+%F0%9F%94%8D;Content+Creator+%F0%9F%8E%A5" alt="Typing SVG" />
   </a>
 </p>
@@ -23,7 +23,7 @@
   <a href="https://www.instagram.com/m3licosta" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://melissa-portfolio-nu.vercel.app/#home" target="_blank">
+  <a href="https://mellcosta.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://github.com/mellcosta" target="_blank">
